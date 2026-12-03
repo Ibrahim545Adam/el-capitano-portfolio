@@ -43,7 +43,7 @@ A responsive home healthcare business website built using HTML and CSS.
 - Responsive design.
 - WhatsApp appointment booking.
 
-- [View Live Website](https://ibrahim545adam.github.io/nurse-connect-updated/)
+- [View Live Website](https://ibrahim545adam.github.io/nurseconnectgh-nurse-connect-updated/)
 - [View GitHub Repository](https://github.com/ibrahim545adam/nurse-connect-updated)
 
 ## 📬 Contact
